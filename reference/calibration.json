@@ -1,0 +1,10 @@
+{
+ "anchors_version": "v2",
+ "a": 1.23,
+ "b": 0.71,
+ "n": 647,
+ "r": 0.903,
+ "judge": "claude-opus-4-8",
+ "effort": "medium",
+ "note": "theta_cal = a + b * theta_bracket. Fitted on the 670-item calibration set minus the 20 anchors, each bracket-scored (3 panels of 5 anchors) against its Bradley-Terry theta. Bracket panels: build_panels(anchors, n_panels=6, m=5, seed=101)."
+}

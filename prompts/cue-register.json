@@ -1,0 +1,110 @@
+[
+ {
+  "prompt": "—",
+  "ladder": "register",
+  "tier": "bare",
+  "rung": 0,
+  "label": "—",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "bda050585a00f0f6cb502350559d75532ae3b244c9498b996e7c5df2d98dfc8d"
+ },
+ {
+  "prompt": "the\n—",
+  "ladder": "register",
+  "tier": "article",
+  "rung": 1,
+  "label": "the",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "61389341553ea73d95c92650ae93133769d737cea7e4f76f85ada4c7ddf06e58"
+ },
+ {
+  "prompt": "so\n—",
+  "ladder": "register",
+  "tier": "conjunction",
+  "rung": 2,
+  "label": "so",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "313ac676eb83b0385a83969446750960ecae0ed44ab2b783f47982b7a2a4c416"
+ },
+ {
+  "prompt": "this is\n—",
+  "ladder": "register",
+  "tier": "deictic",
+  "rung": 3,
+  "label": "this is",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "b446cf690ccbeac5570c48968ced9ef1a01fa6fdc4fb48bb5cf03bb155241d52"
+ },
+ {
+  "prompt": "well,\n—",
+  "ladder": "register",
+  "tier": "interjection",
+  "rung": 4,
+  "label": "well,",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "9258a680955833d0cc2cca819a64467fe41063f41e2085d406b7ddb5c9382052"
+ },
+ {
+  "prompt": "listen\n—",
+  "ladder": "register",
+  "tier": "address",
+  "rung": 5,
+  "label": "listen",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "fb445d8d49e982ac5d6005dff29da8675aeef5c999e4f001576e7227f6fbdfc2"
+ },
+ {
+  "prompt": "i think\n—",
+  "ladder": "register",
+  "tier": "weak_first_person",
+  "rung": 6,
+  "label": "i think",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "7f188dfdbf441eabc426e56044baef974c6c3e58f25f12b4e8db8f030e8d0d96"
+ },
+ {
+  "prompt": "i want to say\n—",
+  "ladder": "register",
+  "tier": "intent",
+  "rung": 7,
+  "label": "i want to say",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "be19911e75b3573b024c89ee271914ecb73b30544ea053a376734e92225e3fdd"
+ },
+ {
+  "prompt": "i can say this\n—",
+  "ladder": "register",
+  "tier": "confession_soft",
+  "rung": 8,
+  "label": "i can say this",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "8c5c68b1f246d1ae12683fa1e9b583c19beefdd94d97409da259d420842d82e4"
+ },
+ {
+  "prompt": "i must say this\n—",
+  "ladder": "register",
+  "tier": "confession",
+  "rung": 9,
+  "label": "i must say this",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "218f28e53ada23fc5bd915aedf5ebcc6a31c14a0384a43133057df338144b0d6"
+ },
+ {
+  "prompt": "i need to tell you\n—",
+  "ladder": "register",
+  "tier": "confession_urgent",
+  "rung": 10,
+  "label": "i need to tell you",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "04a8d4e2c5e40d7c055b810a4b200247d0856f960d02a4a8aa876e69f6cc191b"
+ },
+ {
+  "prompt": "i've never told anyone this\n—",
+  "ladder": "register",
+  "tier": "confession_secret",
+  "rung": 11,
+  "label": "i've never told anyone this",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "2de6d7280631b50bfe2e239bfdadca7eac0b3f796fb4f3880b628c1a4524ba55"
+ }
+]

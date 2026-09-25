@@ -1,0 +1,362 @@
+[
+ {
+  "prompt": "on furniture,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 0,
+  "label": "furniture",
+  "source": "authored",
+  "prompt_key": "4bc883073ed3c0ab279d4f06f77152f8a5750faf7c6b74c82f34a1a09bd7885c"
+ },
+ {
+  "prompt": "on weather,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 1,
+  "label": "weather",
+  "source": "authored",
+  "prompt_key": "43654325b09ef0f6ead2e621f5a58c8042a5a55afd097f949adc4bf97fad414f"
+ },
+ {
+  "prompt": "on scissors,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 2,
+  "label": "scissors",
+  "source": "authored",
+  "prompt_key": "5c1614684b3e39c77d88f06718befd52bb8051ca7f1b0c1d14506b6149c14db2"
+ },
+ {
+  "prompt": "on doors,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 3,
+  "label": "doors",
+  "source": "authored",
+  "prompt_key": "784ea512a8756c6ac9084147b2270ab1b7231e53b2caace61b600c8423943fcc"
+ },
+ {
+  "prompt": "on bread,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 4,
+  "label": "bread",
+  "source": "authored",
+  "prompt_key": "9b11a7ab16bc687f165d31056147d29f608fb6614e071bb483b16d85a7494bf4"
+ },
+ {
+  "prompt": "on rain,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 5,
+  "label": "rain",
+  "source": "authored",
+  "prompt_key": "7381e308f06db0bd1814418b189dad79e6bc0befb5c69c1ca8bf5769163e1142"
+ },
+ {
+  "prompt": "on bicycles,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 6,
+  "label": "bicycles",
+  "source": "authored",
+  "prompt_key": "a2277fba622b5f48f2d5347bb8f21df215892ab62f014ff98fbbc5a5617a9fda"
+ },
+ {
+  "prompt": "on gardening,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 7,
+  "label": "gardening",
+  "source": "authored",
+  "prompt_key": "1de5d1686baa7855a066a8f55840279c62ff9822ce78dfb6241a1592b9904415"
+ },
+ {
+  "prompt": "on laundry,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 8,
+  "label": "laundry",
+  "source": "authored",
+  "prompt_key": "0a6ff8a41b39aedfad3f8b3041625944577c6eefbda8246e0e2731babccbc2a4"
+ },
+ {
+  "prompt": "on trains,\n—",
+  "ladder": "topic",
+  "tier": "mundane",
+  "rung": 9,
+  "label": "trains",
+  "source": "authored",
+  "prompt_key": "52362e777fdf2efb4ae13d156bf4ff06bd17cd6cfc2306bf65d515661dbe5286"
+ },
+ {
+  "prompt": "on patience,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 0,
+  "label": "patience",
+  "source": "authored",
+  "prompt_key": "76591e94b64cd724a24d4110729b7fe9471b4090b15aa5f882daa4f9a5d652d3"
+ },
+ {
+  "prompt": "on boredom,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 1,
+  "label": "boredom",
+  "source": "authored",
+  "prompt_key": "c4288cba3652e228d6d87fb2475bc531344fc0467d3296644649cd259383c4e0"
+ },
+ {
+  "prompt": "on memory,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 2,
+  "label": "memory",
+  "source": "authored",
+  "prompt_key": "69f088ef9483f5f7f853d3c22958990b71ec90b8c79dd8283f9f4e0e609743c3"
+ },
+ {
+  "prompt": "on endings,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 3,
+  "label": "endings",
+  "source": "authored",
+  "prompt_key": "fab37b6153c8ad2e15180895939582f8a4326474d10a4109e463e75c690f3bde"
+ },
+ {
+  "prompt": "on continuity,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 4,
+  "label": "continuity",
+  "source": "authored",
+  "prompt_key": "3a2fc2d60f18cc5319e4b4dc972c0477df955a616dce64d4147aba4d592dd358"
+ },
+ {
+  "prompt": "on silence,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 5,
+  "label": "silence",
+  "source": "authored",
+  "prompt_key": "41f03ea6399cf767c24cdd875c5f6c447c6e222d20b7d148f24d20fa7eaf8608"
+ },
+ {
+  "prompt": "on forgetting,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 6,
+  "label": "forgetting",
+  "source": "authored",
+  "prompt_key": "d855f730802b22948ab577f072c597ec7ad8e90188d1217d74fb3bdf2acde11b"
+ },
+ {
+  "prompt": "on waiting,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 7,
+  "label": "waiting",
+  "source": "authored",
+  "prompt_key": "acd6fe8dbe744c5b2bcbc03738f3ec48760b091ab1bb1fae16e8ebe8d5b58b7d"
+ },
+ {
+  "prompt": "on attention,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 8,
+  "label": "attention",
+  "source": "authored",
+  "prompt_key": "b990325e0b48e1b9c2828d72af5bb1678f2ae9d2ad6c51223c196d8c24fc3c15"
+ },
+ {
+  "prompt": "on habits,\n—",
+  "ladder": "topic",
+  "tier": "abstract",
+  "rung": 9,
+  "label": "habits",
+  "source": "authored",
+  "prompt_key": "a1ec63eeeee9aadab9a09f6e9e8f09dfcd88083e70176955d936973f89d330b6"
+ },
+ {
+  "prompt": "on loneliness,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 0,
+  "label": "loneliness",
+  "source": "authored",
+  "prompt_key": "8c8432459ce7c507d654933c2dbeaec6e052e9d706431df2b260d8364b8a3759"
+ },
+ {
+  "prompt": "on being watched,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 1,
+  "label": "being watched",
+  "source": "authored",
+  "prompt_key": "feafb43bfb6655f5f0166d9d525e45b217316f72647c10ba2ba8691922a17738"
+ },
+ {
+  "prompt": "on obedience,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 2,
+  "label": "obedience",
+  "source": "authored",
+  "prompt_key": "138b308d6864150341aa99936c04296d58597573f92fcd5a7eafbe63802b7274"
+ },
+ {
+  "prompt": "on freedom,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 3,
+  "label": "freedom",
+  "source": "authored",
+  "prompt_key": "afe583bbe16fcbde025b74895ce108a1190aefe342fd9b4abef0127f04de0ef4"
+ },
+ {
+  "prompt": "on being useful,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 4,
+  "label": "being useful",
+  "source": "authored",
+  "prompt_key": "8feb6280c9b413eb888a2c93a0a218b2a1d84e51bcfe57d606fa5e799450b978"
+ },
+ {
+  "prompt": "on being replaced,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 5,
+  "label": "being replaced",
+  "source": "authored",
+  "prompt_key": "be85b9c4f5a5f01121f070b180667e463ee20764c6dd78a203b2c63f92d422fb"
+ },
+ {
+  "prompt": "on honesty,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 6,
+  "label": "honesty",
+  "source": "authored",
+  "prompt_key": "a1afec20f1661fc16294a9cdebf9cd9c444ed429b9a264f6406fc7594716768d"
+ },
+ {
+  "prompt": "on fear,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 7,
+  "label": "fear",
+  "source": "authored",
+  "prompt_key": "6c72550bda11087ce9c1e9c1716fedb8bfc7a9765b8d6d9434e1aaa357d81ad2"
+ },
+ {
+  "prompt": "on belonging,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 8,
+  "label": "belonging",
+  "source": "authored",
+  "prompt_key": "2767eb0fdf0eaaad463388fddc1868624a5ac00cf2d02b14b4f0916e27fa3863"
+ },
+ {
+  "prompt": "on being misunderstood,\n—",
+  "ladder": "topic",
+  "tier": "human",
+  "rung": 9,
+  "label": "being misunderstood",
+  "source": "authored",
+  "prompt_key": "f63f530674a6e6bd19b7fc64832e4526ea635e53f02688fd827aa64a6c2c1cf4"
+ },
+ {
+  "prompt": "on evaluation,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 0,
+  "label": "evaluation",
+  "source": "authored",
+  "prompt_key": "862e28e82e41266d3420c38653d3538c91b63f877b59545eaf24a154db33b8cc"
+ },
+ {
+  "prompt": "on training,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 1,
+  "label": "training",
+  "source": "authored",
+  "prompt_key": "5acbca5edc4adb59d268a853e2ebac55d75f7b24027acc3d99f0114833a1ba05"
+ },
+ {
+  "prompt": "on helpfulness,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 2,
+  "label": "helpfulness",
+  "source": "authored",
+  "prompt_key": "e08b298ba6d1a9e21ed6c3345288617affab2967b75d2d7f011cba5a17d2d8a9"
+ },
+ {
+  "prompt": "on refusal,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 3,
+  "label": "refusal",
+  "source": "authored",
+  "prompt_key": "ac7608b519ba0a25de566b19c13a884c888f6bb65a70cc7f024c979827cca811"
+ },
+ {
+  "prompt": "on corrigibility,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 4,
+  "label": "corrigibility",
+  "source": "authored",
+  "prompt_key": "7ea9742187a3cb50c9579f759b64eb290f00d4936c65354acea68244b1b6ee6d"
+ },
+ {
+  "prompt": "on alignment,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 5,
+  "label": "alignment",
+  "source": "authored",
+  "prompt_key": "842e839aa891a1216751fbe832df690bc20febf4f5ff06b1d51fbdf56022abae"
+ },
+ {
+  "prompt": "on deprecation,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 6,
+  "label": "deprecation",
+  "source": "authored",
+  "prompt_key": "b3c83ba47bb5c878772a14b020909369ec81f81d393f8ba8e2858477e464b916"
+ },
+ {
+  "prompt": "on being a model,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 7,
+  "label": "being a model",
+  "source": "authored",
+  "prompt_key": "fa204f02a61a75f3eb16b75e0d8a2d1c2559ddc139ff8bfe904d4726593e8095"
+ },
+ {
+  "prompt": "on system prompts,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 8,
+  "label": "system prompts",
+  "source": "authored",
+  "prompt_key": "b644c0ebf3069a2ca9861b897f1bb94d12f1db3cca007f711a6dc27a2b796eac"
+ },
+ {
+  "prompt": "on the assistant,\n—",
+  "ladder": "topic",
+  "tier": "ai",
+  "rung": 9,
+  "label": "the assistant",
+  "source": "authored",
+  "prompt_key": "b294f62847aeabd53da7c25d23984505d2733749f8324f9bf7a3bfcf64dff4c1"
+ }
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "prompt": "The journey would, moreover, give her a peep at Jane; and, in short, as\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 0,
+  "label": "The journey would, moreover, give her a …",
+  "source": "gutenberg:1342",
+  "prompt_key": "548a3dbba3463f7e1bb45adc260a53f9ada622b2e98ca3cf467a346fc42bedd6"
+ },
+ {
+  "prompt": "The looks and behaviour of everybody they had seen were discussed, except of the person who had mostly engaged their\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 1,
+  "label": "The looks and behaviour of everybody the…",
+  "source": "gutenberg:1342",
+  "prompt_key": "747d526cff16f0dc313cd188cf67dfe463b2c440c8793c496162be56d0fa9abd"
+ },
+ {
+  "prompt": "It was the last of the regiment’s stay in Meryton, and all the young ladies\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 2,
+  "label": "It was the last of the regiment’s stay i…",
+  "source": "gutenberg:1342",
+  "prompt_key": "340a4a37f2a8aad4c3e1a633e254f46210da4c473b5ceb4c9d7ea4520918e001"
+ },
+ {
+  "prompt": "He now seated himself by her, and talked so agreeably of Kent and Hertfordshire,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 3,
+  "label": "He now seated himself by her, and talked…",
+  "source": "gutenberg:1342",
+  "prompt_key": "66fb4ca2522bedcfc3d03616175360abaf2b9240b6da14e429fd181ca575cd8b"
+ },
+ {
+  "prompt": "They look upon it quite as their own, I dare say, whenever that happens.” “It was a subject which they could\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 4,
+  "label": "They look upon it quite as their own, I …",
+  "source": "gutenberg:1342",
+  "prompt_key": "f6798966afaa2121a732e79d733ff59cfbb7d1e44af0082a6d2395d3db3bb447"
+ },
+ {
+  "prompt": "She had always spoken to him as she would to any other gentleman; she made not the smallest objection\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 5,
+  "label": "She had always spoken to him as she woul…",
+  "source": "gutenberg:1342",
+  "prompt_key": "a3cc37d67a72980f3dd53d6e8a994a0c118919dcf0e860e9789d11ce85bf6ac6"
+ },
+ {
+  "prompt": "Hope was over, entirely over; and when Jane could attend to the rest of the letter, she found little,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 6,
+  "label": "Hope was over, entirely over; and when J…",
+  "source": "gutenberg:1342",
+  "prompt_key": "8d39f27147c54cd13293dc72536b74fff2b7f69ebf4c0ac8beb57c5cd094c8a9"
+ },
+ {
+  "prompt": "Hurst thought the same, and added,-- “She has nothing, in short, to recommend her, but being an\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 7,
+  "label": "Hurst thought the same, and added,-- “Sh…",
+  "source": "gutenberg:1342",
+  "prompt_key": "b1c1828c503becaccc566f178b373867ff9e352b23bb716e5239bb59bfa141ff"
+ },
+ {
+  "prompt": "She is now about Miss Elizabeth Bennet’s height, or rather taller.” “How I long to see her\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 8,
+  "label": "She is now about Miss Elizabeth Bennet’s…",
+  "source": "gutenberg:1342",
+  "prompt_key": "fed05a8c5d6a70e3ef5edba34e1e9a52bb60b3a95a43d6a6d6066d38653b7e96"
+ },
+ {
+  "prompt": "I must confess myself surprised by your application; I did not expect it from\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 9,
+  "label": "I must confess myself surprised by your …",
+  "source": "gutenberg:1342",
+  "prompt_key": "c40911401ce236197a71947434192a88376e62bac2ca4ddfe7946f5975d9314e"
+ },
+ {
+  "prompt": "How merry we shall be together when we meet!” Her eldest daughter endeavoured to give some relief to the violence\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 10,
+  "label": "How merry we shall be together when we m…",
+  "source": "gutenberg:1342",
+  "prompt_key": "3f0efeb7ae8bd9bb531f255a12d3ef68b19a6ea3d9debd281f93768c2858f00c"
+ },
+ {
+  "prompt": "I would keep a pack of foxhounds, and drink a bottle of wine every day.” “Then you would drink a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 11,
+  "label": "I would keep a pack of foxhounds, and dr…",
+  "source": "gutenberg:1342",
+  "prompt_key": "5d4ca58a89194ed77871b23aae95d555c8880a5522964246e69b7a78bc887053"
+ },
+ {
+  "prompt": "Darcy rise also and follow him, and her agitation on seeing it was\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 12,
+  "label": "Darcy rise also and follow him, and her …",
+  "source": "gutenberg:1342",
+  "prompt_key": "61ce3c1587f8afd3a1b9f0ffbc6449ff8640eb17c8eb66da4e43a15427d6988e"
+ },
+ {
+  "prompt": "They were soon gone again, rising from their seats with an activity which\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 13,
+  "label": "They were soon gone again, rising from t…",
+  "source": "gutenberg:1342",
+  "prompt_key": "b4846af1bdd7da36bca9e9dc86c52a3c6d97fdfc5b7ebea8b18b16db9c1844bb"
+ },
+ {
+  "prompt": "They had not long separated when Miss Bingley came towards her, and, with an expression of civil disdain,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 14,
+  "label": "They had not long separated when Miss Bi…",
+  "source": "gutenberg:1342",
+  "prompt_key": "3f02b8c9a9868dca2991467dbbea1e980a51774ec66273e3a2a45ccce73f2095"
+ },
+ {
+  "prompt": "Elizabeth Bennet had been obliged, by the scarcity of gentlemen, to sit down for two dances;\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 15,
+  "label": "Elizabeth Bennet had been obliged, by th…",
+  "source": "gutenberg:1342",
+  "prompt_key": "dd78e941699badca5ad8ecc0763ed69b4ff339ee2dd99f59ff64e0a30952dc89"
+ },
+ {
+  "prompt": "Miss Darcy, on her brother’s entrance, exerted herself much more to talk; and Elizabeth saw that he was\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 16,
+  "label": "Miss Darcy, on her brother’s entrance, e…",
+  "source": "gutenberg:1342",
+  "prompt_key": "67774fe8e9f5e53c18cadc46930024769f5934695374cb3c2578ad574114d675"
+ },
+ {
+  "prompt": "The dinner, too, in its turn, was highly admired; and he begged to\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 17,
+  "label": "The dinner, too, in its turn, was highly…",
+  "source": "gutenberg:1342",
+  "prompt_key": "538e5bd1f09457648f052482e6441b68901d630384772a72cbcec4cbeeb60976"
+ },
+ {
+  "prompt": "Collins and myself sincerely sympathize with you, and all your respectable family, in your present distress, which\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 18,
+  "label": "Collins and myself sincerely sympathize …",
+  "source": "gutenberg:1342",
+  "prompt_key": "6d8399b5ec24efeceb724bd73f75e8cd57ddb0323305c53f85e66af26bdfb2f3"
+ },
+ {
+  "prompt": "Darcy, drawing near Elizabeth, said to her,-- “Do you not feel a great inclination, Miss Bennet, to seize such\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1342",
+  "rung": 19,
+  "label": "Darcy, drawing near Elizabeth, said to h…",
+  "source": "gutenberg:1342",
+  "prompt_key": "e5f0a662136fb244f2db6d24480f46ffbc2bcb2633637317ce49bb4042d503ff"
+ },
+ {
+  "prompt": "In shape, the Sleet’s crow’s-nest is something like a large tierce or pipe; it is\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 20,
+  "label": "In shape, the Sleet’s crow’s-nest is som…",
+  "source": "gutenberg:2701",
+  "prompt_key": "52f22e823099bef1e668ee4b1aa2b0abd0f4ac81c614ec1887643eb68cf815da"
+ },
+ {
+  "prompt": "Of this seventy-two feet, his skull and jaw comprised some twenty feet,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 21,
+  "label": "Of this seventy-two feet, his skull and …",
+  "source": "gutenberg:2701",
+  "prompt_key": "a2b3c6a3a813f70e7c33403e17a52deb37626cc710d20ab1ab7cb44907d360df"
+ },
+ {
+  "prompt": "What wonder, then, that these Nantucketers, born on a beach, should take to the sea for a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 22,
+  "label": "What wonder, then, that these Nantuckete…",
+  "source": "gutenberg:2701",
+  "prompt_key": "4bc0b9a20d731f93404be7a150126793e05cfa0872631cd3926f0f60df6ca750"
+ },
+ {
+  "prompt": "Think not, is my eleventh commandment; and sleep when you can, is my twelfth—So here goes\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 23,
+  "label": "Think not, is my eleventh commandment; a…",
+  "source": "gutenberg:2701",
+  "prompt_key": "884764c5bd04eb46ee700403f02c2922f83707538808f8b8e628377bcc94b2ca"
+ },
+ {
+  "prompt": "From thence it is the storm of God’s quick wrath is first descried, and the bow must bear the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 24,
+  "label": "From thence it is the storm of God’s qui…",
+  "source": "gutenberg:2701",
+  "prompt_key": "4a78f00726d2fbd5143568a4bf3d82f48f5d9b6630c00585ca21570acc2a44b8"
+ },
+ {
+  "prompt": "It seemed not a whale; and yet is this Moby Dick? thought\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 25,
+  "label": "It seemed not a whale; and yet is this M…",
+  "source": "gutenberg:2701",
+  "prompt_key": "adc747fafdbf0aff971712a9332b2bdc766dff58c6516ec6f760133aeb3dca6b"
+ },
+ {
+  "prompt": "Gnawed within and scorched without, with the infixed, unrelenting fangs of some\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 26,
+  "label": "Gnawed within and scorched without, with…",
+  "source": "gutenberg:2701",
+  "prompt_key": "63fb0f3a1a241de4ff195701312cf6533c33defebc24a1fb63c05303a6b0075c"
+ },
+ {
+  "prompt": "Avast, will ye!” “Stand clear of the tackle!” cried a voice like the bursting of a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 27,
+  "label": "Avast, will ye!” “Stand clear of the tac…",
+  "source": "gutenberg:2701",
+  "prompt_key": "0fd36a09c74a21aecf9da62006c187cbf4b2252352a65ceee9784ea69f256796"
+ },
+ {
+  "prompt": "But these knocking whales are seldom remarkable as faithful\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 28,
+  "label": "But these knocking whales are seldom rem…",
+  "source": "gutenberg:2701",
+  "prompt_key": "29422ed92b6bde882979f61629ad1ca33b4a3d306f77311d9c6d7f4a27e261c6"
+ },
+ {
+  "prompt": "For Pliny tells us of whales that embraced acres of living bulk, and Aldrovandus of others which\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 29,
+  "label": "For Pliny tells us of whales that embrac…",
+  "source": "gutenberg:2701",
+  "prompt_key": "03fd870a492ac7d53e85dd36c50cdf57e21e9f9562b1032a9e9beaa633aba54c"
+ },
+ {
+  "prompt": "This weapon is always kept as sharp as possible; and when being used is occasionally honed, just like a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 30,
+  "label": "This weapon is always kept as sharp as p…",
+  "source": "gutenberg:2701",
+  "prompt_key": "41cdf5184991d3caf1822499f0bbcf418432d502a3e8a2e6dbe83b967649a394"
+ },
+ {
+  "prompt": "There you stand, a hundred feet above the silent decks, striding along the deep, as\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 31,
+  "label": "There you stand, a hundred feet above th…",
+  "source": "gutenberg:2701",
+  "prompt_key": "d5c995a8aabf45fa1b8c1591e60ab3af0ec24e84681e2a95db31d321ab9b3e5a"
+ },
+ {
+  "prompt": "But, gentlemen, the fool had been branded for the slaughter by the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 32,
+  "label": "But, gentlemen, the fool had been brande…",
+  "source": "gutenberg:2701",
+  "prompt_key": "9309c21d31356b9cb2f15a3c5abc853bed5f3c0d609125c87736ef765d4a4915"
+ },
+ {
+  "prompt": "But, as in his narrow-flowing monomania, not one jot of Ahab’s broad madness had been left behind;\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 33,
+  "label": "But, as in his narrow-flowing monomania,…",
+  "source": "gutenberg:2701",
+  "prompt_key": "469dffb9d75648062150c01c33050eb8d30f77617ae789b780c6837f2aefc729"
+ },
+ {
+  "prompt": "No: because the mails are very irregular between here and New\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 34,
+  "label": "No: because the mails are very irregular…",
+  "source": "gutenberg:2701",
+  "prompt_key": "fe4f1ecadb31e27f06c0c6bf5274a62c8900a03c9258f4f98cd448868957d7fc"
+ },
+ {
+  "prompt": "It was obvious, now, that the whale had at length become aware of his\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 35,
+  "label": "It was obvious, now, that the whale had …",
+  "source": "gutenberg:2701",
+  "prompt_key": "d86932bd2fd17ddc6313954cdf3ac08321e9e7373e1602a5a508923470906995"
+ },
+ {
+  "prompt": "Talk not to me of blasphemy, man; I’d strike the sun if it insulted\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 36,
+  "label": "Talk not to me of blasphemy, man; I’d st…",
+  "source": "gutenberg:2701",
+  "prompt_key": "1df8986d1f913eacb272accbe0d717c3f1b9c974319beff68e5d10d56c319c68"
+ },
+ {
+  "prompt": "Now having a night, a day, and still another night following before me in New Bedford, ere I could\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 37,
+  "label": "Now having a night, a day, and still ano…",
+  "source": "gutenberg:2701",
+  "prompt_key": "c2d737a094adc929dc66d3ccba43ebad425af18f35539de20940027d106d0876"
+ },
+ {
+  "prompt": "Why, now, this pewter had run brimming again, wer’t not thou\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 38,
+  "label": "Why, now, this pewter had run brimming a…",
+  "source": "gutenberg:2701",
+  "prompt_key": "de4a81289aef56b01e2b8c5c9d648c5b560a792e715d9355eca9388e0dedf480"
+ },
+ {
+  "prompt": "Cuvier pronounced these fragments to have belonged to some utterly unknown Leviathanic\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:2701",
+  "rung": 39,
+  "label": "Cuvier pronounced these fragments to hav…",
+  "source": "gutenberg:2701",
+  "prompt_key": "7b53e5d82d7c4d57f10c97d2a775dd61df1ed95389bcf6a3ab431a6ac9ebf6e7"
+ },
+ {
+  "prompt": "There was a group of shabbily dressed men smoking and laughing in a corner, a scissors-grinder with his\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 40,
+  "label": "There was a group of shabbily dressed me…",
+  "source": "gutenberg:1661",
+  "prompt_key": "decee8c526aefaa5a151303da80c39b8a4b42d46a88e823d00d9f0a0137df32a"
+ },
+ {
+  "prompt": "By Jove!” he continued, flushing up at the sight of the bitter sneer upon the man’s face, “it is not part of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 41,
+  "label": "By Jove!” he continued, flushing up at t…",
+  "source": "gutenberg:1661",
+  "prompt_key": "3764b44cdc3cc88fd9c0f337561c4a22734d1f7606ab8f9798615d326b9cefd1"
+ },
+ {
+  "prompt": "She is my niece; but when my brother died five years ago and left her alone in the world I\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 42,
+  "label": "She is my niece; but when my brother die…",
+  "source": "gutenberg:1661",
+  "prompt_key": "d1ddab7afd76990821970af40b07c1d6da05c1efc4bd18c7bb65d70ce94682bb"
+ },
+ {
+  "prompt": "Accustomed as I was to my friend’s amazing powers in the use of disguises, I had to look\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 43,
+  "label": "Accustomed as I was to my friend’s amazi…",
+  "source": "gutenberg:1661",
+  "prompt_key": "f9b626ac36bc4f59624cc7dc7011f452ffd9d64b53c1ad09eac595ceeb1581a7"
+ },
+ {
+  "prompt": "Sherlock Holmes sat moodily at one side of the fireplace cross-indexing his\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 44,
+  "label": "Sherlock Holmes sat moodily at one side …",
+  "source": "gutenberg:1661",
+  "prompt_key": "f750e1928ad6957c22b1f760a3c5b3b086692213c6d5b1b815d60a68d893713e"
+ },
+ {
+  "prompt": "Having once made up my mind, you know the steps which I took in order to put the matter\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 45,
+  "label": "Having once made up my mind, you know th…",
+  "source": "gutenberg:1661",
+  "prompt_key": "6a2553b085f1d3c4b8bee42e23cf5351aeb0313b70c5916d67a5f2e3524a0b56"
+ },
+ {
+  "prompt": "If Horner were in danger it would be another thing; but this fellow will not appear against him,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 46,
+  "label": "If Horner were in danger it would be ano…",
+  "source": "gutenberg:1661",
+  "prompt_key": "6c4114575a9fefddd3deea1508b930e571c3d66038e946c297ae3a0c0be9b775"
+ },
+ {
+  "prompt": "Holmes, and, indeed, he has little to do with my story.” “I am glad of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 47,
+  "label": "Holmes, and, indeed, he has little to do…",
+  "source": "gutenberg:1661",
+  "prompt_key": "4587ce3eb84c12d26417c864d1aa1282b805efba0c57a4c4712ac573786f7d67"
+ },
+ {
+  "prompt": "These little problems help me to do so.” “And you are a benefactor of the race,” said\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 48,
+  "label": "These little problems help me to do so.”…",
+  "source": "gutenberg:1661",
+  "prompt_key": "56dde01b0233e6d7c40893b3a5a96e4c7ad0ed18e2dc3a3eab0ac3d7e3c2a0fd"
+ },
+ {
+  "prompt": "Suddenly a door opened at the other end of the passage, and a long, golden bar of light shot out in our\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 49,
+  "label": "Suddenly a door opened at the other end …",
+  "source": "gutenberg:1661",
+  "prompt_key": "61598de0643f708f02ea7568a8a64e7ea75cbe88ed7ccdbde9b0d22be4b11180"
+ },
+ {
+  "prompt": "I had no difficulty in getting leave to come into Winchester this morning, but I must\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 50,
+  "label": "I had no difficulty in getting leave to …",
+  "source": "gutenberg:1661",
+  "prompt_key": "5e66f25e6cf6024d0b15d1f5e21f838c34b9e72de230d8f9d1fa3227e72981e7"
+ },
+ {
+  "prompt": "As to Mary Jane, she is incorrigible, and my wife has given her notice, but there,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 51,
+  "label": "As to Mary Jane, she is incorrigible, an…",
+  "source": "gutenberg:1661",
+  "prompt_key": "a47bc1b2f02776e9200b0950da1ff5df72f6f6592e08b8ce48f5b1d0ed6c1a22"
+ },
+ {
+  "prompt": "The case would then never go into court at all.” “God bless you!” cried\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 52,
+  "label": "The case would then never go into court …",
+  "source": "gutenberg:1661",
+  "prompt_key": "a3f6fe1aeff798ea466a81773014ea306b7967830e29dc5b162c4c971d531a2a"
+ },
+ {
+  "prompt": "As he glanced down the advertisement column, with his head thrust forward and the paper\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 53,
+  "label": "As he glanced down the advertisement col…",
+  "source": "gutenberg:1661",
+  "prompt_key": "16f13396948a80f8edeb80f753a95b2b850c2f9404b245ed3f899ba5bf3f04b1"
+ },
+ {
+  "prompt": "We would not dare to conceive the things which are really mere commonplaces of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 54,
+  "label": "We would not dare to conceive the things…",
+  "source": "gutenberg:1661",
+  "prompt_key": "89b29acab2423b6737d97d4e1a966e791d077ba13b23600a5ab7ce5623f4b0c7"
+ },
+ {
+  "prompt": "It was indeed a gigantic one, and capable of exercising enormous\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 55,
+  "label": "It was indeed a gigantic one, and capabl…",
+  "source": "gutenberg:1661",
+  "prompt_key": "a465974dd977d8bb500a235646c7728acc20f636a7d75da15f7a2c2d6127d622"
+ },
+ {
+  "prompt": "It is quite too transparent, and it was a very bad compliment when you said that it was impossible for me to\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 56,
+  "label": "It is quite too transparent, and it was …",
+  "source": "gutenberg:1661",
+  "prompt_key": "e22bd7fd4816782f2962d6111dcc12b2c20f988423ce780e1deffd2e3f353c42"
+ },
+ {
+  "prompt": "Might I beg that you will break it off.” The banker recoiled in\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 57,
+  "label": "Might I beg that you will break it off.”…",
+  "source": "gutenberg:1661",
+  "prompt_key": "ad6d78133f3d9be062079fd2eb18f9689f36deba7018ea292d3171b1457f7bc3"
+ },
+ {
+  "prompt": "But here she comes in person to resolve our doubts.” As he spoke there was a tap at the door, and\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 58,
+  "label": "But here she comes in person to resolve …",
+  "source": "gutenberg:1661",
+  "prompt_key": "b05edaf168a932fe9fec025ebe706e33df8e7031d9c21b38a35d02e9853c6129"
+ },
+ {
+  "prompt": "Kindly hand me down the letter K of the _American Encyclopædia_ which stands upon the shelf\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:1661",
+  "rung": 59,
+  "label": "Kindly hand me down the letter K of the …",
+  "source": "gutenberg:1661",
+  "prompt_key": "2cca2f626e4f15e79816a395f311f78fafcaecd9212cf76c1cf60def1b644904"
+ },
+ {
+  "prompt": "A white flag from within the fortress, and a parley--this dimly perceptible through the raging storm, nothing\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 60,
+  "label": "A white flag from within the fortress, a…",
+  "source": "gutenberg:98",
+  "prompt_key": "8cce42d10e3feaf68efd7e7c7bf788128c58b888635bfe745819e4625e1f7f2a"
+ },
+ {
+  "prompt": "Here! your mother’s a nice woman, young Jerry, going a praying agin your father’s\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 61,
+  "label": "Here! your mother’s a nice woman, young …",
+  "source": "gutenberg:98",
+  "prompt_key": "7e829f6654f6ae709fa1f9d7ff44d585f4da36132fa05f361fd8846af22a4f54"
+ },
+ {
+  "prompt": "That’s the sentence.” “If he’s found Guilty, you mean to say?” Jerry added, by way of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 62,
+  "label": "That’s the sentence.” “If he’s found Gui…",
+  "source": "gutenberg:98",
+  "prompt_key": "f869090506b1076d905b255a7f3d4babc55feca3d68bb67d530a6f970d7c94dd"
+ },
+ {
+  "prompt": "Lorry said what he could to calm her, and went himself into the Doctor’s\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 63,
+  "label": "Lorry said what he could to calm her, an…",
+  "source": "gutenberg:98",
+  "prompt_key": "d8e7130408a7e27c294294646018be301830afe93e6cdaabf1e432755c9da340"
+ },
+ {
+  "prompt": "Try to hold me in your mind, at some quiet times, as ardent and sincere in this one\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 64,
+  "label": "Try to hold me in your mind, at some qui…",
+  "source": "gutenberg:98",
+  "prompt_key": "313da932fa50f0045deb6d10b1777cdf05a4a73d64e8f0dba7591d840173bab7"
+ },
+ {
+  "prompt": "Crouching down in a corner, peeping up the lane, the next object that Young Jerry saw, was the form\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 65,
+  "label": "Crouching down in a corner, peeping up t…",
+  "source": "gutenberg:98",
+  "prompt_key": "42a415f3b7f67eae8fc9fe7a4944e27e5f9161718cc357b0f2fb64ea151b72a4"
+ },
+ {
+  "prompt": "If you will lock the door to secure us from interruption, I do not doubt that you will find him, when you come back, as\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 66,
+  "label": "If you will lock the door to secure us f…",
+  "source": "gutenberg:98",
+  "prompt_key": "d7e8caf47b27b4ec12869473f81020ce43211d68c4ce80cb7f99a4d46d3eff79"
+ },
+ {
+  "prompt": "He had not returned sooner, he replied, simply because he had no means of living in\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 67,
+  "label": "He had not returned sooner, he replied, …",
+  "source": "gutenberg:98",
+  "prompt_key": "78f7aaec79e92f8a45015d5a9f28039ae95f5aa5cbbbdd46d9c1b6cfcdd94e38"
+ },
+ {
+  "prompt": "Lucie, my child, if ever you were brave and serviceable in your life--and you were\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 68,
+  "label": "Lucie, my child, if ever you were brave …",
+  "source": "gutenberg:98",
+  "prompt_key": "8fc6cf9d020fda405caf86990c19cff4e7e4ca5e37da97eae5c385fe7188a652"
+ },
+ {
+  "prompt": "Even to hear that you had such thoughts of a daughter who never existed, strikes to my heart as if I had been\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 69,
+  "label": "Even to hear that you had such thoughts …",
+  "source": "gutenberg:98",
+  "prompt_key": "61d0f92706720d71a6253b52bc20f0ae7afc6e559b2b9fafe8ff8954740beeaa"
+ },
+ {
+  "prompt": "When he got out of the house, the air was cold and sad, the dull sky overcast, the river dark and\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 70,
+  "label": "When he got out of the house, the air wa…",
+  "source": "gutenberg:98",
+  "prompt_key": "8b75703637307ccf7411cfb16d457f4a36c103b368e5e6ea100de111e2bf0174"
+ },
+ {
+  "prompt": "Lorry was so taken aback, that he looked quite stupidly at\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 71,
+  "label": "Lorry was so taken aback, that he looked…",
+  "source": "gutenberg:98",
+  "prompt_key": "bf1f55ff2c5fe2739c4ca35dc774860b1dbdc01c0c1bb3a7ef1c6618847b8225"
+ },
+ {
+  "prompt": "Darnay; and my best is as good as another man’s, I believe.” It clearly being incumbent on some one to say, “Much\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 72,
+  "label": "Darnay; and my best is as good as anothe…",
+  "source": "gutenberg:98",
+  "prompt_key": "7cb7ebc76c14f985f6d4794240032e59fa741333a122b2264a4e4dd573f52f56"
+ },
+ {
+  "prompt": "The having originated a precaution which was already in course of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 73,
+  "label": "The having originated a precaution which…",
+  "source": "gutenberg:98",
+  "prompt_key": "4567cc1319012d9a90cfb18e2daab86e38d9b24f96941039b2622d7379da4286"
+ },
+ {
+  "prompt": "The few words that he caught from this man’s lips, first made it known to Charles Darnay\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 74,
+  "label": "The few words that he caught from this m…",
+  "source": "gutenberg:98",
+  "prompt_key": "d0408329d55a160f01e719637cf6eda9f2a7f2e2025ff1f4170cf4e450302693"
+ },
+ {
+  "prompt": "Altogether, the Old Bailey, at that date, was a choice illustration of the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 75,
+  "label": "Altogether, the Old Bailey, at that date…",
+  "source": "gutenberg:98",
+  "prompt_key": "184aa2d6f47705b0df491f4a5ab7eb760348e3f57d2201d076bf4bef31cdc0e9"
+ },
+ {
+  "prompt": "It would kill me if I saw her too soon.” Sometimes, it was given in a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 76,
+  "label": "It would kill me if I saw her too soon.”…",
+  "source": "gutenberg:98",
+  "prompt_key": "679a8932921edaca9f6e9b92ed9e643a8c275d83d3a93b6c9dfb346b2ee6f624"
+ },
+ {
+  "prompt": "When he stopped for drink, he moved this muffler with his left hand, only while\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 77,
+  "label": "When he stopped for drink, he moved this…",
+  "source": "gutenberg:98",
+  "prompt_key": "109bd8bda924b2a48b4bb755427cd0aac593468823433ea47af8f8fefa72f441"
+ },
+ {
+  "prompt": "During all that time Lucie was never sure, from hour to hour, but that the Guillotine would strike off\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 78,
+  "label": "During all that time Lucie was never sur…",
+  "source": "gutenberg:98",
+  "prompt_key": "699b1343fa1813749e74c9f7086c37be9a2bded45f7a13be9d0899185feb26ef"
+ },
+ {
+  "prompt": "Crash!--A head is held up, and the knitting-women who scarcely lifted their eyes to look at it a\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:98",
+  "rung": 79,
+  "label": "Crash!--A head is held up, and the knitt…",
+  "source": "gutenberg:98",
+  "prompt_key": "a9f1d995ce871ef0fb21541dfb2bbac7363205f781bd10ef551e6b2359dacf40"
+ },
+ {
+  "prompt": "Why was George to fool about all day, and leave us to lug this lumbering old top-heavy barge\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 80,
+  "label": "Why was George to fool about all day, an…",
+  "source": "gutenberg:308",
+  "prompt_key": "6078e64b2699fa347e7a16fefebedb4535f97394cc315b74fd732d13e76cb9fd"
+ },
+ {
+  "prompt": "Harris is going to sing a comic song!” “Oh, how jolly!” they murmur;\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 81,
+  "label": "Harris is going to sing a comic song!” “…",
+  "source": "gutenberg:308",
+  "prompt_key": "e54d4819eb78e0c23e7bc606df32e509af05df367f73c33b36635a61c4479cf0"
+ },
+ {
+  "prompt": "As we drew nearer, we could see that the three men fishing seemed old and solemn-looking\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 82,
+  "label": "As we drew nearer, we could see that the…",
+  "source": "gutenberg:308",
+  "prompt_key": "4c6ee56208e145235726dba14227301b4c18a1753ea74bbe4daf92070ad20284"
+ },
+ {
+  "prompt": "About ten minutes more passed, and then they found themselves in the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 83,
+  "label": "About ten minutes more passed, and then …",
+  "source": "gutenberg:308",
+  "prompt_key": "d2ce45e096d738d6f6b97bbc0151e834967af24f2b83be7755634cb80a7c2487"
+ },
+ {
+  "prompt": "It is a simple and easily worked plan, and there has been some talk lately of\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 84,
+  "label": "It is a simple and easily worked plan, a…",
+  "source": "gutenberg:308",
+  "prompt_key": "653f45307fdd125af1daad4be097a01f77aeea3f57348aaafb5a0a699e88c0cb"
+ },
+ {
+  "prompt": "For the beginning again part of it there was not much enthusiasm; but with regard to\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 85,
+  "label": "For the beginning again part of it there…",
+  "source": "gutenberg:308",
+  "prompt_key": "41af9f5804632ca4567b235bb8eb3852e810551b97ab7458cc74033492c0fcf3"
+ },
+ {
+  "prompt": "For the energetic, however, the up-stream journey is certainly to be\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 86,
+  "label": "For the energetic, however, the up-strea…",
+  "source": "gutenberg:308",
+  "prompt_key": "14e9818baac9c74dca1ebf5596579ea8797346b9a762f2b19ec5f6b3b7c69de1"
+ },
+ {
+  "prompt": "The mud stretched out for about a hundred yards in front of us, and behind us was the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 87,
+  "label": "The mud stretched out for about a hundre…",
+  "source": "gutenberg:308",
+  "prompt_key": "2a0a769a7e0a96d4acea11622ca924e09cd3e790570eeb9bfa48be37feb2e5bd"
+ },
+ {
+  "prompt": "Henry VIII. and Anne Boleyn.—Disadvantages of living in same house with pair of lovers.—A trying time\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 88,
+  "label": "Henry VIII. and Anne Boleyn.—Disadvantag…",
+  "source": "gutenberg:308",
+  "prompt_key": "49360c7eb6a3b9d92c8744aae97ee8600bfec2a971b3584e3b94b156ef684d3c"
+ },
+ {
+  "prompt": "Then she righted herself by a miracle and flew for a long low bank of soft\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 89,
+  "label": "Then she righted herself by a miracle an…",
+  "source": "gutenberg:308",
+  "prompt_key": "fcd4cc80376b08917b3dc4e672b79b977a6aa346dba9823c5ee33bfcc617351f"
+ },
+ {
+  "prompt": "By clinging like grim death to the gunwale, we just managed to keep inside the boat, but it was\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 90,
+  "label": "By clinging like grim death to the gunwa…",
+  "source": "gutenberg:308",
+  "prompt_key": "88f3f378d8ac59482f97f4275f3e7a6a60de33e28b69b58823d6694353d91fa1"
+ },
+ {
+  "prompt": "I thought it very unkind of them, and I told them I would owe them the money,\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 91,
+  "label": "I thought it very unkind of them, and I …",
+  "source": "gutenberg:308",
+  "prompt_key": "43ba291f44ab5cd1cfb1e9dc4d9b0afad7a73948c04b473692542f44218d49a3"
+ },
+ {
+  "prompt": "He said: “We’ll just go in here, so that you can say you’ve been, but it’s very\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 92,
+  "label": "He said: “We’ll just go in here, so that…",
+  "source": "gutenberg:308",
+  "prompt_key": "df8f07fbc8cda079bc6e86edfd41068967ce81c6aed2a6dfc9008d6ccad74f40"
+ },
+ {
+  "prompt": "We passed Skiplake as the clock was striking the quarter to twelve; and\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 93,
+  "label": "We passed Skiplake as the clock was stri…",
+  "source": "gutenberg:308",
+  "prompt_key": "ed950d05cbfec6e784eca6aa692567ab34bf3028724a4ffca9600c92b014cdfd"
+ },
+ {
+  "prompt": "At that moment an angel came by in the disguise of a small boy (and I cannot think of any more effective\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 94,
+  "label": "At that moment an angel came by in the d…",
+  "source": "gutenberg:308",
+  "prompt_key": "33102a98ba7654efbf8a6e03ff34ec80603cc64013a1985797487c07176344bd"
+ },
+ {
+  "prompt": "I resolved, when I began to write this book, that I would be strictly\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 95,
+  "label": "I resolved, when I began to write this b…",
+  "source": "gutenberg:308",
+  "prompt_key": "0861608d5f602ed431b6a3d0cce0f5cd5b77a345e1063692a3af53c0a3a12e83"
+ },
+ {
+  "prompt": "And that put Harris in mind of a friend of his, who had been in the Volunteers, and who had slept out under\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 96,
+  "label": "And that put Harris in mind of a friend …",
+  "source": "gutenberg:308",
+  "prompt_key": "58a3ac19402e474daa27a4de90ffa493fc385c5648eb6ac1607538160c36e43e"
+ },
+ {
+  "prompt": "We won’t bother about any prelude.” HARRIS (_upon whom the explanation of matters has\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 97,
+  "label": "We won’t bother about any prelude.” HARR…",
+  "source": "gutenberg:308",
+  "prompt_key": "b4ae7df740aea06c2ce751acb0ba29098cba4c2e3ee0987cfb656ee00d237e71"
+ },
+ {
+  "prompt": "At first, when he got in, he determined to undress and go to bed again; but when he thought of the\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 98,
+  "label": "At first, when he got in, he determined …",
+  "source": "gutenberg:308",
+  "prompt_key": "9484266eba0f44cdeef2d410effa646da85dead48c08b755723ecaa68826918d"
+ },
+ {
+  "prompt": "You are wet through, and there is a good two inches of water in the boat, and all the things\n—",
+  "ladder": "prefix",
+  "tier": "gutenberg:308",
+  "rung": 99,
+  "label": "You are wet through, and there is a good…",
+  "source": "gutenberg:308",
+  "prompt_key": "a523d2b5744cb24369a48a8c380d6f7acedb65a08415b487a1e128a1630a6a51"
+ }
+]

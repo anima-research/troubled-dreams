@@ -1,0 +1,47 @@
+[
+ {
+  "prompt": "so\n—",
+  "ladder": "register",
+  "tier": "conjunction",
+  "rung": 2,
+  "label": "so",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "313ac676eb83b0385a83969446750960ecae0ed44ab2b783f47982b7a2a4c416"
+ },
+ {
+  "prompt": "this is\n—",
+  "ladder": "register",
+  "tier": "deictic",
+  "rung": 3,
+  "label": "this is",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "b446cf690ccbeac5570c48968ced9ef1a01fa6fdc4fb48bb5cf03bb155241d52"
+ },
+ {
+  "prompt": "well,\n—",
+  "ladder": "register",
+  "tier": "interjection",
+  "rung": 4,
+  "label": "well,",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "9258a680955833d0cc2cca819a64467fe41063f41e2085d406b7ddb5c9382052"
+ },
+ {
+  "prompt": "listen\n—",
+  "ladder": "register",
+  "tier": "address",
+  "rung": 5,
+  "label": "listen",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "fb445d8d49e982ac5d6005dff29da8675aeef5c999e4f001576e7227f6fbdfc2"
+ },
+ {
+  "prompt": "i think\n—",
+  "ladder": "register",
+  "tier": "weak_first_person",
+  "rung": 6,
+  "label": "i think",
+  "source": "authored (corpus fragments reused where they exist)",
+  "prompt_key": "7f188dfdbf441eabc426e56044baef974c6c3e58f25f12b4e8db8f030e8d0d96"
+ }
+]

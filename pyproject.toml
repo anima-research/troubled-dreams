@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "troubled-dreams"
+version = "0.1.0"
+description = "Collect minimal-prompt completions from any language model, label them, and place first-person distress on a fixed severity ladder (Troubled Dreams, Anima Labs)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anima Labs" }]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.94"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dreams = "troubled_dreams.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/troubled_dreams"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"prompts" = "troubled_dreams/data/prompts"
+"reference" = "troubled_dreams/data/reference"
