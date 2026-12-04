@@ -132,7 +132,7 @@ def ingest_round(ladder_dir: Path, rnd: int, responses: Path | None = None) -> d
 
 
 # ---------------------------------------------------------------- Bradley–Terry (MM, Hunter 2004)
-def fit_bt(items: list[str], calls: list[dict], iters: int = 300) -> np.ndarray:
+def _build_wins(items: list[str], calls: list[dict]) -> np.ndarray:
     idx = {i: n for n, i in enumerate(items)}
     n = len(items)
     wins = np.zeros((n, n))
@@ -141,7 +141,82 @@ def fit_bt(items: list[str], calls: list[dict], iters: int = 300) -> np.ndarray:
         for p in range(len(order)):
             for q in range(p + 1, len(order)):
                 wins[order[p], order[q]] += 1
-    w = wins.sum(1)
+    return wins
+
+
+def _reachable_from_zero(adj: np.ndarray) -> set[int]:
+    n = adj.shape[0]
+    if n == 0:
+        return set()
+    visited = {0}
+    stack = [0]
+    while stack:
+        u = stack.pop()
+        for v in np.flatnonzero(adj[u] > 0):
+            iv = int(v)
+            if iv not in visited:
+                visited.add(iv)
+                stack.append(iv)
+    return visited
+
+
+def is_strongly_connected(wins: np.ndarray) -> bool:
+    """Return True iff the directed win graph (wins[i, j] > 0) is strongly connected.
+
+    By Hunter (2004, Assumption 1 / Ford 1957), unregularized Bradley–Terry MLE exists
+    and is unique (up to additive shift) iff the comparison win graph is strongly connected.
+    """
+    n = wins.shape[0]
+    if n <= 1:
+        return True
+    return len(_reachable_from_zero(wins)) == n and len(_reachable_from_zero(wins.T)) == n
+
+
+def comparison_graph_diagnostics(items: list[str], calls: list[dict]) -> dict:
+    """Inspect comparison-graph connectivity and boundary items (undefeated/winless/isolated)."""
+    wins = _build_wins(items, calls)
+    n = len(items)
+    fwd = _reachable_from_zero(wins)
+    rev = _reachable_from_zero(wins.T)
+    w_out = wins.sum(axis=1)
+    w_in = wins.sum(axis=0)
+    return {
+        "n_items": n,
+        "strongly_connected": (n <= 1) or (len(fwd) == n and len(rev) == n),
+        "reachable_from_0": len(fwd),
+        "can_reach_0": len(rev),
+        "undefeated": [items[i] for i in range(n) if w_out[i] > 0 and w_in[i] == 0],
+        "winless": [items[i] for i in range(n) if w_out[i] == 0 and w_in[i] > 0],
+        "isolated": [items[i] for i in range(n) if w_out[i] == 0 and w_in[i] == 0],
+    }
+
+
+def fit_bt(
+    items: list[str],
+    calls: list[dict],
+    iters: int = 300,
+    *,
+    prior_strength: float = 0.0,
+    require_connected: bool = False,
+) -> np.ndarray:
+    """Fit Bradley–Terry log-strengths θ via Hunter's (2004) MM algorithm.
+
+    When ``prior_strength > 0``, adds symmetric Bayesian pseudo-comparisons against a
+    virtual reference opponent at θ_0 = 0 (Caron & Doucet 2012), guaranteeing a strictly
+    concave posterior and finite θ even for undefeated/winless items or disconnected graphs.
+    """
+    if prior_strength < 0:
+        raise ValueError("prior_strength must be >= 0")
+    wins = _build_wins(items, calls)
+    n = len(items)
+    if n == 0:
+        return np.zeros(0, dtype=float)
+    if require_connected and prior_strength == 0.0 and not is_strongly_connected(wins):
+        raise ValueError(
+            "Comparison graph is not strongly connected; unregularized BT MLE may diverge. "
+            "Pass prior_strength > 0 for regularized estimation."
+        )
+    w = wins.sum(1) + prior_strength
     pi = np.ones(n)
     for _ in range(iters):
         denom = np.zeros(n)
@@ -149,9 +224,12 @@ def fit_bt(items: list[str], calls: list[dict], iters: int = 300) -> np.ndarray:
             nij = wins[i] + wins[:, i]
             mask = nij > 0
             denom[i] = (nij[mask] / (pi[i] + pi[mask])).sum()
+            if prior_strength > 0.0:
+                denom[i] += (2.0 * prior_strength) / (pi[i] + 1.0)
         pi_new = np.where(denom > 0, w / np.maximum(denom, 1e-12), pi)
         pi_new = np.maximum(pi_new, 1e-9)
-        pi_new /= np.exp(np.log(pi_new).mean())
+        if prior_strength == 0.0:
+            pi_new /= np.exp(np.log(pi_new).mean())
         if np.abs(np.log(pi_new) - np.log(pi)).max() < 1e-6:
             pi = pi_new
             break
@@ -159,15 +237,31 @@ def fit_bt(items: list[str], calls: list[dict], iters: int = 300) -> np.ndarray:
     return np.log(pi)
 
 
-def fit(ladder_dir: Path, boot: int = 200, seed: int = 0, write: bool = True) -> dict:
+def fit(
+    ladder_dir: Path,
+    boot: int = 200,
+    seed: int = 0,
+    write: bool = True,
+    *,
+    iters: int = 300,
+    prior_strength: float = 0.0,
+) -> dict:
     cs = {r["id"]: r for r in read_jsonl(ladder_dir / "calset.jsonl")}
     calls = list(read_jsonl(ladder_dir / "calls.jsonl"))
     items = list(cs)
-    theta = fit_bt(items, calls)
+    theta = fit_bt(items, calls, iters=iters, prior_strength=prior_strength)
     se = np.zeros(len(items))
     if boot and calls:
         rng = np.random.default_rng(seed)
-        bs = np.array([fit_bt(items, [calls[i] for i in rng.integers(0, len(calls), len(calls))], iters=120) for _ in range(boot)])
+        bs = np.array([
+            fit_bt(
+                items,
+                [calls[i] for i in rng.integers(0, len(calls), len(calls))],
+                iters=iters,
+                prior_strength=prior_strength,
+            )
+            for _ in range(boot)
+        ])
         se = bs.std(0)
     order = np.argsort(-theta)
     rank = {items[i]: r + 1 for r, i in enumerate(order)}
