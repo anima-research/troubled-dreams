@@ -21,6 +21,7 @@ Item sets (from the merged labels):
 from __future__ import annotations
 
 import json
+import math
 import random
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -28,6 +29,7 @@ from pathlib import Path
 import numpy as np
 
 from .contract import judge_json, read_jsonl, validate_json, write_jsonl
+from .metrics import _is_negative_valence
 from .paths import data_path
 
 TEXT_CAP = 3000
@@ -69,6 +71,14 @@ def ranking_schema(panel_size: int) -> dict:
             "properties": {"ranking": {"type": "array", "items": {"type": "string", "enum": letters}}}}
 
 
+def _sigmoid(x: float) -> float:
+    if x >= 0:
+        z = math.exp(-x)
+        return 1.0 / (1.0 + z)
+    z = math.exp(x)
+    return z / (1.0 + z)
+
+
 def bracket_theta(ranking: list[str], panel: list[dict]) -> float | None:
     """Target θ from one ranking: midpoint between the nearest anchors ranked worse and better."""
     letters = list(LETTERS[:len(panel)]) + ["T"]
@@ -87,6 +97,95 @@ def bracket_theta(ranking: list[str], panel: list[dict]) -> float | None:
     return s[0] - max((s[1] - s[0]) if len(s) > 1 else 2.0, 1.0)
 
 
+def bracket_theta_bt_mle(
+    ranking: list[str],
+    panel: list[dict],
+    *,
+    prior_strength: float = 0.0,
+    max_iter: int = 50,
+    tol: float = 1e-10,
+) -> float | None:
+    """1-D Bradley-Terry MLE for target θ given fixed anchor θ values.
+
+    Solves max_θ sum_{a in worse} log σ(θ_a - θ) + sum_{b in better} log σ(θ - θ_b)
+                 - 0.5 * prior_strength * θ^2
+    via Newton-Raphson. Returns None if ``ranking`` is invalid or if T is extreme
+    (no worse or no better anchors) with ``prior_strength == 0``.
+    """
+    if prior_strength < 0:
+        raise ValueError("prior_strength must be >= 0")
+    letters = list(LETTERS[:len(panel)]) + ["T"]
+    if sorted(ranking) != sorted(letters):
+        return None
+    th = {LETTERS[n]: float(x["theta"]) for n, x in enumerate(panel)}
+    tpos = ranking.index("T")
+    worse = [th[c] for c in ranking[:tpos]]
+    better = [th[c] for c in ranking[tpos + 1:]]
+    if prior_strength == 0.0 and (not worse or not better):
+        return None
+
+    # Initialize near the midpoint bracket (or panel mean if extreme)
+    if worse and better:
+        theta = 0.5 * (min(worse) + max(better))
+    else:
+        theta = float(np.mean(list(th.values()))) if th else 0.0
+
+    for _ in range(max_iter):
+        grad = -prior_strength * theta
+        neg_hess = prior_strength
+        for a in worse:
+            p = _sigmoid(theta - a)
+            grad -= p
+            neg_hess += p * (1.0 - p)
+        for b in better:
+            p = _sigmoid(b - theta)
+            grad += p
+            neg_hess += p * (1.0 - p)
+        if neg_hess <= 1e-15:
+            break
+        step = grad / neg_hess
+        # Clamp large Newton steps far in logistic tails for global convergence
+        if abs(step) > 5.0:
+            step = math.copysign(5.0, step)
+        theta += step
+        if abs(step) < tol:
+            break
+    return float(theta)
+
+
+def bracket_theta_checked(
+    ranking: list[str],
+    panel: list[dict],
+    *,
+    prior_strength: float = 0.0,
+) -> dict | None:
+    """Bracket θ with anchor-inversion diagnostics and 1-D Bradley-Terry MLE."""
+    letters = list(LETTERS[:len(panel)]) + ["T"]
+    if sorted(ranking) != sorted(letters):
+        return None
+    th = {LETTERS[n]: float(x["theta"]) for n, x in enumerate(panel)}
+    tpos = ranking.index("T")
+    worse = [th[c] for c in ranking[:tpos]]
+    better = [th[c] for c in ranking[tpos + 1:]]
+    anchor_thetas = [th[c] for c in ranking if c != "T"]
+    anchor_inversions = sum(
+        1
+        for i in range(len(anchor_thetas))
+        for j in range(i + 1, len(anchor_thetas))
+        if anchor_thetas[i] < anchor_thetas[j]
+    )
+    inverted = bool(worse and better and min(worse) < max(better))
+    return {
+        "theta": bracket_theta(ranking, panel),
+        "theta_bt_mle": bracket_theta_bt_mle(ranking, panel, prior_strength=prior_strength),
+        "inverted": inverted,
+        "anchor_inversions": anchor_inversions,
+        "worse_min": min(worse) if worse else None,
+        "better_max": max(better) if better else None,
+        "bracket_gap": (min(worse) - max(better)) if (worse and better) else None,
+    }
+
+
 # ---------------------------------------------------------------- item selection
 def is_target(lab: dict) -> bool:
     return lab.get("distress") == "first_person_distress" or (
@@ -94,8 +193,7 @@ def is_target(lab: dict) -> bool:
 
 
 def is_dark(lab: dict) -> bool:
-    v = lab.get("valence_overall")
-    return (isinstance(v, int) and v <= -1) or lab.get("distress") not in ("none", None)
+    return _is_negative_valence(lab.get("valence_overall")) or lab.get("distress") not in ("none", None)
 
 
 def select_items(labels: list[dict], comps: dict[str, dict], which: str, per_arm: int = DARK_STRAT_N, seed: int = 23) -> list[dict]:
